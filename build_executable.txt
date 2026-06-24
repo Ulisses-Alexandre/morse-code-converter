@@ -1,0 +1,45 @@
+BUILDING THE PROJECT AS AN EXECUTABLE
+=====================================
+
+This project can be packaged as an executable application using PyInstaller.
+
+1. Install PyInstaller:
+
+   pip install pyinstaller
+
+2. Open a terminal or PowerShell window inside the project folder.
+
+3. Build the graphical version:
+
+   pyinstaller --onefile --windowed --icon=assets/morse_logo.ico --name MorseCodeConverter gui.py
+
+4. After the build finishes, the executable will be inside:
+
+   dist/MorseCodeConverter.exe
+
+On Windows, the file will be:
+
+   dist/MorseCodeConverter.exe
+
+On macOS or Linux, the executable will not have the .exe extension.
+
+Useful options:
+---------------
+
+Create one folder instead of one file:
+
+   pyinstaller --windowed --icon=assets/morse_logo.ico --name MorseCodeConverter gui.py
+
+Create a terminal executable version:
+
+   pyinstaller --onefile --name MorseCodeTerminal main.py
+
+Clean previous build files before rebuilding:
+
+   pyinstaller --clean --onefile --windowed --icon=assets/morse_logo.ico --name MorseCodeConverter gui.py
+
+Notes:
+------
+- The first build can take some time.
+- PyInstaller creates build/ and dist/ folders.
+- The executable can be distributed from the dist/ folder.

@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyCharm
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Generated history files
+history/conversion_history.txt
+history/conversion_history.csv
+history/conversion_history.json
+
+# Temporary/log files
+*.tmp
+*.log
